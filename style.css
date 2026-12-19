@@ -120,7 +120,13 @@ header {
 section:not(.hero) {
     padding: 75px 10%;
 }
-
+<div class="test-buttons"
+style="display:flex; flex-direction:column; gap:15px; margin-top:25px;"><button type="button"
+id="bootstrapTest"
+class="btn btn-primary w-100">Bootstrap Test </button><button type="button"
+id="tailwindTest"
+class="w-full bg-cyan-500 text-white p-3 rounded-lg"
+style="display:block; width:100%; background:#06b6d4; color:white; padding:12px; border-radius:8px;">Tailwind Test </button></div>
 section h2 {
     text-align: center;
     color: #00aaff;
