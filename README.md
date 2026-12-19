@@ -8,8 +8,7 @@ The website presents my personal profile, education, technical skills, projects,
 
 Live Website
 
-"Visit My Portfolio" (https://man22418.github.io/Aleligni-portfolio/)
-
+[Visit My Portfolio]https://man22418.github.io/Aleligniportfolio/
 Technologies Used
 
 - HTML5
@@ -44,15 +43,15 @@ AleligniPortfolio/
 ├── README.md
 │
 ├── images/
-│   └── profile.jpg
+│ └── profile.jpg
 │
 └── cv/
-    └── Aleligni_Kindihun_CV-1.pdf
+└── Aleligni_Kindihun_CV-1.pdf
 
 Installation and Usage
 
 1. Clone this repository:
-   
+
    "git clone https://github.com/man22418/Aleligni-portfolio.git"
 
 2. Open the project folder.
